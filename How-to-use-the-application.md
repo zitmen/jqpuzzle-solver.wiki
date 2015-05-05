@@ -1,5 +1,7 @@
 Interface is designed as a guide, so everything happens in a few simple steps. See [the video](http://www.youtube.com/watch?v=Z6Q3tZGQrnk) for demonstration.
 
+[![jQpuzzle solver](http://img.youtube.com/vi/Z6Q3tZGQrnk/0.jpg)](http://www.youtube.com/watch?v=Z6Q3tZGQrnk)
+
 ## 1. size selection
 Here you can choose of either 3x3 (8-puzzle), or 4x4 (15-puzzle). Maybe in the next release you will be able to choose a puzzle of any size. Who knows :-)
 
